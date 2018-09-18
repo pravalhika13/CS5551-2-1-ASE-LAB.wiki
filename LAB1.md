@@ -23,7 +23,11 @@ b. Local storage to store login/regster details of users.
 ![](https://github.com/pravalhika13/CS5551-2-1-ASE-LAB/blob/master/LAB1/documentation/local%20storage.PNG?raw=true)
 
 2. **MASHUP PAGE:**
-Mashup for text translation into our prescribed language and including youtube video.
+Mashup for text translation into our prescribed language and including youtube video. The below is the code to include our different options for language translation. Any of the above language can be chosen based on our requirement.
+
+![](https://github.com/pravalhika13/CS5551-2-1-ASE-LAB/blob/master/LAB1/documentation/languages%20mentioned.PNG?raw=true)
+
+
 
 A button is created for login/Register for our mashup page.
 
