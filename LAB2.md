@@ -8,7 +8,8 @@ MEMBER 2: OH SEUNGHYUN
 
 CLASS ID: 36
 
-TASK 1: Using Firebase console signup and login activity is created.
+TASK 1: Using Firebase console signup and login activity is created including Camera feature.
+
 
 CODE: 
 
@@ -46,12 +47,17 @@ It checks the empty fields and valid credentials. If credentials are valid it le
 
 ![](https://github.com/pravalhika13/CS5551-2-1-ASE-LAB/blob/master/LAB2/ANDROID/documentation/login2.PNG?raw=true)
 
+SAVE:
+
+This is the save function which consists of use details and phone number. All the details are to be filled and click on save button else it displays the message "please fill all the details and save".
+
+![](https://github.com/pravalhika13/CS5551-2-1-ASE-LAB/blob/master/LAB2/ANDROID/documentation/savebutton.PNG?raw=true)
+
 OUTPUT:
 
 Home page consists of LOGIN and REGISTER which can be seen in the below screenshot.
 
-![](https://github.com/pravalhika13/CS5551-2-1-ASE-LAB/blob/master/LAB2/ANDROID/documentation/login%20and%20register.jpeg?
-raw=true)
+![](https://github.com/pravalhika13/CS5551-2-1-ASE-LAB/blob/master/LAB2/ANDROID/documentation/login%20and%20register.jpeg?raw=true)
 
 Register with the email ID and password. If the password or any email ID field is left empty it displays error message. Later on clicking on register button it leads us to the home page.
 
@@ -64,6 +70,12 @@ On giving the correct credentials as registered in the first step it leads us to
 On clicking on CAMERA it gives access to the camera. Take the picture and after the image gets saved it gives us the score based on image. For example in the below screenshot it displays keyboard, PC and color score based on the image.
 
 ![](https://github.com/pravalhika13/CS5551-2-1-ASE-LAB/blob/master/LAB2/ANDROID/documentation/camera%20output.jpeg?raw=true)
+
+User details can be given with specified name and phone number. On clicking save it displays message saying saved successfully and can be returned back to home page.
+
+![](https://github.com/pravalhika13/CS5551-2-1-ASE-LAB/blob/master/LAB2/ANDROID/documentation/save.jpeg?raw=true)
+
+
 
 
 
