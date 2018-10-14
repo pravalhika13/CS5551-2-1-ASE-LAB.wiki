@@ -10,6 +10,8 @@ CLASS ID: 36
 
 TASK 1: Using Firebase console signup and login activity is created including Camera feature.
 
+Video link: https://drive.google.com/file/d/19CtFm9q81nwmjJ3rKlkZEXBpSOoPUo98/view
+
 
 CODE: 
 
