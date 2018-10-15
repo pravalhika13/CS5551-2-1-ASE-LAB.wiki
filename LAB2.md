@@ -78,10 +78,36 @@ User details can be given with specified name and phone number. On clicking save
 ![](https://github.com/pravalhika13/CS5551-2-1-ASE-LAB/blob/master/LAB2/ANDROID/documentation/save.jpeg?raw=true)
 
 
+Task2: Word classifier ionic app that consume 'uClassify' API
 
+Video Link: https://youtu.be/RxPncbUJd3k
 
+uClassify : https://www.uclassify.com/browse/uclassify/sentiment
 
+Code:
 
+UI:
+![](https://raw.githubusercontent.com/pravalhika13/CS5551-2-1-ASE-LAB/master/LAB2/IONIC/docs/home.html.png)
+home.html contains three ionic ui object.
+1) Textbox that will takes user input to classify
+2) Button to execute classification
+3) Label that will display result (negative/positive)
 
+Script:
+![](https://raw.githubusercontent.com/pravalhika13/CS5551-2-1-ASE-LAB/master/LAB2/IONIC/docs/home.ts.png)
+home.ts have two anguler model binded to ui element (searchText, outputText)
+and when clickButton() event raised, it will call getClassified method from restProvider class.
+based on data being returned from getClassified method, it will set outputText to display.
 
+![](https://raw.githubusercontent.com/pravalhika13/CS5551-2-1-ASE-LAB/master/LAB2/IONIC/docs/rest.ts.png)
+rest.ts is consuming uClassify public rest api
 
+Output:
+Home Screen
+![](https://raw.githubusercontent.com/pravalhika13/CS5551-2-1-ASE-LAB/master/LAB2/IONIC/docs/home.png)
+
+Positive result
+![](https://github.com/pravalhika13/CS5551-2-1-ASE-LAB/blob/master/LAB2/IONIC/docs/i%20am%20so%20happy%20today.png)
+
+Negative result
+![](https://github.com/pravalhika13/CS5551-2-1-ASE-LAB/blob/master/LAB2/IONIC/docs/i%20am%20so%20sad.png)
